@@ -46,7 +46,7 @@ This is prefilled table with default values: `book series`, `book`, `chapter/sto
 |pseudonymId|integer|FK:`Pseudonyms.id`|
 |typeId|integer|FK:`EntityTypes.id`, not null, default="chapter/story"|
 |parentId|integer|FK:`Entities.id`|
-|order|integer||
+|order|integer|not null|
 |isPublished|boolean|default=`false`|
 - Sequelize belongsTo `Users` association
 - Sequelize belongsTo `Pseudonyms` association
@@ -60,5 +60,6 @@ This is prefilled table with default values: `book series`, `book`, `chapter/sto
 |------|---------|-------|
 |id    |serial   |PK     |
 |parentId|integer|FK:`Entities.id`, "chapter/story" only|
+|order|integer||
 |text|text|not null|
 - Sequelize belongsTo `Entities` association
