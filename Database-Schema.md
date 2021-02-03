@@ -31,7 +31,7 @@ Tables:
 |Column|Data Type|Details|
 |------|---------|-------|
 |id    |serial   |PK     |
-|type|varchar(10)|not null|
+|type|varchar(13)|not null|
 - Sequelize hasMany `Entities` association
 
 This is prefilled table with default values: `book series`, `book`, `chapter/story`
@@ -41,7 +41,7 @@ This is prefilled table with default values: `book series`, `book`, `chapter/sto
 |------|---------|-------|
 |id    |serial   |PK     |
 |title|varchar(255)||
-|description"varchar(1000)||
+|description|varchar(1000)||
 |userId|integer|FK:`Users.id`, not null|
 |pseudonymId|integer|FK:`Pseudonyms.id`|
 |typeId|integer|FK:`EntityTypes.id`, not null, default="chapter/story"|
