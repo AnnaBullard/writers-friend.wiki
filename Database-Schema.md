@@ -1,4 +1,11 @@
-Users
+Tables:
+- [Users](#Users)
+- [Pseudonyms](#Pseudonyms)
+- [EntityTypes](#EntityTypes)
+- [Entities](#Entities)
+- [Scenes](#Scenes)
+
+# Users
 |Column|Data Type|Details|
 |------|---------|-------|
 |id    |serial   |PK     |
@@ -8,7 +15,7 @@ Users
 - Sequelize hasMany `Pseudonyms` association
 - Sequelize hasMany `Entities` association
 
-Pseudonyms
+# Pseudonyms
 |Column|Data Type|Details|
 |------|---------|-------|
 |id    |serial   |PK     |
@@ -20,7 +27,7 @@ Pseudonyms
 - Sequelize belongsTo `Users` association
 - Sequelize hasMany `Entities` association
 
-EntityTypes
+# EntityTypes
 |Column|Data Type|Details|
 |------|---------|-------|
 |id    |serial   |PK     |
@@ -29,7 +36,7 @@ EntityTypes
 
 This is prefilled table with default values: `book series`, `book`, `chapter/story`
 
-Entities
+# Entities
 |Column|Data Type|Details|
 |------|---------|-------|
 |id    |serial   |PK     |
@@ -48,7 +55,7 @@ Entities
 - Sequelize hasMany `Entities` association as "childrenEntities"
 - Sequelize hasMany `Scenes` association
 
-Scenes
+# Scenes
 |Column|Data Type|Details|
 |------|---------|-------|
 |id    |serial   |PK     |
